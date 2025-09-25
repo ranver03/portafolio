@@ -1,4 +1,8 @@
-# 🚀 Laravel Portfolio App – Setup Dual: Sail & Artisan Serve
+# 🚀 Portfolio Rafael Velásquez – Setup Dual: Sail & Artisan Serve
+
+¡Bienvenido/a a mi portafolio! Aquí, mi intención es que conozcas un poco de mi trabajo. Este portafolio presenta una muestra práctica de las habilidades que he adquirido en los proyectos en los que he trabajado, es una recopilación de funcionalidades, te invito a explorar el código que hay detrás de cada una de ellas. Espero que a través de este recorrido, puedas apreciar mi pasión por la programación y mi dedicación para construir soluciones robustas y funcionales.
+
+-----
 
 Este proyecto está diseñado para funcionar sin fricciones en dos entornos distintos:
 
@@ -15,15 +19,15 @@ Este proyecto está diseñado para funcionar sin fricciones en dos entornos dist
 
 -----
 
-
 ## 📥 Clonar el repositorio
 
 Primero, clona el proyecto en tu máquina local:
 
-```bash
-git clone https://github.com/tu-usuario/tu-repositorio.git
-cd tu-repositorio
-
+  ```bash
+  git clone https://github.com/tu-usuario/tu-repositorio.git
+  cd tu-repositorio
+   ```
+-----
 
 ## ⚙️ Configuración del entorno
 
@@ -67,7 +71,7 @@ No necesitas configurar MySQL ni Docker. Laravel usará el archivo `database/dat
 
 ## 🐳 Modo 2: Laravel Sail (Docker + MySQL)
 
-Para entornos más completos:
+Para entornos más completos requiere que instales **[Laravel Sail](https://laravel.com/docs/12.x/sail)**. Luego ejecuta:
 
 ```bash
 ./vendor/bin/sail up
@@ -103,7 +107,7 @@ touch database/database.sqlite
 
 -----
 
-## 🛠️ Comandos útiles
+## 🛠️ Ya para comenzar ejecuta
 
   * **Migraciones:**
 
@@ -111,9 +115,8 @@ touch database/database.sqlite
     php artisan migrate
     ```
 
-  * **Ver conexión activa:**
+  * **Y dirigete en tu navegador a :**
 
     ```bash
-    php artisan tinker
-    >>> config('database.default')
+      http://localhost:8082
     ```
